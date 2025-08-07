@@ -1,0 +1,23 @@
+{
+  "name": "H3Rd - Women's Civic Platform",
+  "short_name": "H3Rd",
+  "description": "Empowering Gen Z Kenyan Women in Civic Engagement",
+  "theme_color": "#6C5CE7",
+  "background_color": "#F8F4FF",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
